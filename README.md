@@ -2,6 +2,8 @@
 
 A portfolio-ready data analytics project that explores synthetic 2025 retail performance across regions and product categories.
 
+**Author:** Ruqia Rasheed
+
 ## Preview
 
 Open [the published dashboard](https://ruqsmohammed03-rgb.github.io/retail-data-analytics-portfolio/) to view the dashboard.

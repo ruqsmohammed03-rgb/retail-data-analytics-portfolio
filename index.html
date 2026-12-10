@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retail Analytics 2025</title>
+  <style>
+    :root {
+      --ink: #172033; --muted: #697386; --line: #e7ebf2;
+      --panel: #ffffff; --blue: #315efb; --cyan: #65d5ea; --navy: #18264a;
+      --green: #17a673; --cream: #f5f7fb;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Inter, "Segoe UI", sans-serif; background: var(--cream); color: var(--ink); }
+    .shell { max-width: 1180px; margin: 0 auto; padding: 28px; }
+    .header { display: flex; justify-content: space-between; align-items: end; margin-bottom: 22px; }
+    h1 { margin: 0; font-size: 30px; letter-spacing: -0.7px; }
+    .subtitle { margin-top: 6px; color: var(--muted); }
+    .badge { background: #eaf0ff; color: #315efb; border-radius: 999px; padding: 8px 12px; font-weight: 700; font-size: 13px; }
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 14px; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 8px 24px rgba(40, 52, 82, 0.05); }
+    .kpi { padding: 18px 20px; }
+    .kpi-label { color: var(--muted); font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
+    .kpi-value { margin-top: 8px; font-size: 27px; font-weight: 800; }
+    .kpi-note { margin-top: 5px; color: var(--green); font-size: 12px; }
+    .grid { display: grid; grid-template-columns: 1.55fr 1fr; gap: 14px; }
+    .panel { padding: 20px; }
+    .panel-title { margin: 0 0 18px; font-size: 16px; }
+    .bars { height: 220px; display: flex; align-items: end; gap: 12px; border-bottom: 1px solid var(--line); }
+    .bar-column { flex: 1; height: 220px; display: flex; flex-direction: column; justify-content: end; align-items: center; }
+    .bar { width: 100%; max-width: 48px; background: linear-gradient(180deg, var(--cyan), var(--blue)); border-radius: 7px 7px 2px 2px; }
+    .bar-value { display: none; }
+    .bar-label { height: 24px; padding-top: 7px; color: var(--muted); font-size: 12px; }
+    .category-row { display: grid; grid-template-columns: 86px 1fr 86px; align-items: center; gap: 10px; margin: 16px 0; }
+    .category-name { font-size: 13px; }
+    .category-track { height: 10px; background: #edf1f7; border-radius: 999px; overflow: hidden; }
+    .category-fill { height: 100%; background: var(--blue); border-radius: 999px; }
+    .category-value { text-align: right; font-size: 13px; font-weight: 700; }
+    .insights { margin-top: 14px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .insight { padding: 16px 18px; }
+    .insight strong { display: block; color: var(--blue); margin-bottom: 5px; }
+    .insight span { color: var(--muted); font-size: 13px; line-height: 1.45; }
+    table { width: 100%; border-collapse: collapse; }
+    th { text-align: left; color: var(--muted); font-size: 12px; padding: 10px 8px; border-bottom: 1px solid var(--line); }
+    td { padding: 12px 8px; border-bottom: 1px solid var(--line); font-size: 13px; }
+    tr:last-child td { border-bottom: 0; }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="header">
+      <div>
+        <h1>Retail Analytics 2025</h1>
+        <div class="subtitle">Monthly sales performance by region and category</div>
+      </div>
+      <div class="badge">Portfolio Preview</div>
+    </header>
+
+    <section class="kpis">
+      <article class="card kpi"><div class="kpi-label">Revenue</div><div class="kpi-value">$10,303,929</div><div class="kpi-note">12-month total</div></article>
+      <article class="card kpi"><div class="kpi-label">Gross Profit</div><div class="kpi-value">$3,961,798</div><div class="kpi-note">After estimated cost</div></article>
+      <article class="card kpi"><div class="kpi-label">Profit Margin</div><div class="kpi-value">38.4%</div><div class="kpi-note">Above 30% target</div></article>
+      <article class="card kpi"><div class="kpi-label">Top Region</div><div class="kpi-value">West</div><div class="kpi-note">$1,092,881 profit</div></article>
+    </section>
+
+    <section class="grid">
+      <article class="card panel">
+        <h2 class="panel-title">Revenue trend</h2>
+        <div class="bars"><div class="bar-column"><div class="bar-value">$730,218</div><div class="bar" style="height:109px"></div><div class="bar-label">Jan</div></div><div class="bar-column"><div class="bar-value">$743,079</div><div class="bar" style="height:111px"></div><div class="bar-label">Feb</div></div><div class="bar-column"><div class="bar-value">$782,857</div><div class="bar" style="height:117px"></div><div class="bar-label">Mar</div></div><div class="bar-column"><div class="bar-value">$766,246</div><div class="bar" style="height:115px"></div><div class="bar-label">Apr</div></div><div class="bar-column"><div class="bar-value">$804,687</div><div class="bar" style="height:120px"></div><div class="bar-label">May</div></div><div class="bar-column"><div class="bar-value">$833,572</div><div class="bar" style="height:125px"></div><div class="bar-label">Jun</div></div><div class="bar-column"><div class="bar-value">$833,106</div><div class="bar" style="height:125px"></div><div class="bar-label">Jul</div></div><div class="bar-column"><div class="bar-value">$842,269</div><div class="bar" style="height:126px"></div><div class="bar-label">Aug</div></div><div class="bar-column"><div class="bar-value">$879,924</div><div class="bar" style="height:132px"></div><div class="bar-label">Sep</div></div><div class="bar-column"><div class="bar-value">$904,864</div><div class="bar" style="height:135px"></div><div class="bar-label">Oct</div></div><div class="bar-column"><div class="bar-value">$1,046,750</div><div class="bar" style="height:157px"></div><div class="bar-label">Nov</div></div><div class="bar-column"><div class="bar-value">$1,136,357</div><div class="bar" style="height:170px"></div><div class="bar-label">Dec</div></div></div>
+      </article>
+      <article class="card panel">
+        <h2 class="panel-title">Revenue by category</h2>
+        <div class="category-row"><div class="category-name">Electronics</div><div class="category-track"><div class="category-fill" style="width:100%"></div></div><div class="category-value">$3,773,178</div></div><div class="category-row"><div class="category-name">Furniture</div><div class="category-track"><div class="category-fill" style="width:69%"></div></div><div class="category-value">$2,610,813</div></div><div class="category-row"><div class="category-name">Clothing</div><div class="category-track"><div class="category-fill" style="width:62%"></div></div><div class="category-value">$2,330,188</div></div><div class="category-row"><div class="category-name">Office</div><div class="category-track"><div class="category-fill" style="width:42%"></div></div><div class="category-value">$1,589,750</div></div>
+      </article>
+    </section>
+
+    <section class="insights">
+      <article class="card insight"><strong>Growth signal</strong><span>2025-12 delivered the highest monthly revenue.</span></article>
+      <article class="card insight"><strong>Category leader</strong><span>Electronics generated the largest revenue contribution.</span></article>
+      <article class="card insight"><strong>Regional opportunity</strong><span>West leads on profit; lower-margin regions need review.</span></article>
+    </section>
+
+    <section class="card panel" style="margin-top:14px">
+      <h2 class="panel-title">Regional performance</h2>
+      <table>
+        <thead><tr><th>Region</th><th>Revenue</th><th>Profit</th><th>Margin</th></tr></thead>
+        <tbody><tr><td>North</td><td>$2,696,207</td><td>$1,028,891</td><td>38.2%</td></tr><tr><td>South</td><td>$2,277,314</td><td>$881,594</td><td>38.7%</td></tr><tr><td>East</td><td>$2,499,739</td><td>$958,432</td><td>38.3%</td></tr><tr><td>West</td><td>$2,830,669</td><td>$1,092,881</td><td>38.6%</td></tr></tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

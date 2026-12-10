@@ -4,7 +4,7 @@ A portfolio-ready data analytics project that explores synthetic 2025 retail per
 
 ## Preview
 
-Open `dashboard.html` to view the dashboard.
+Open [the published dashboard](https://ruqsmohammed03-rgb.github.io/retail-data-analytics-portfolio/) to view the dashboard.
 
 ## Dataset
 
